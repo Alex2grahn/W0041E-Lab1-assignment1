@@ -1,0 +1,50 @@
+[gd_scene format=3 uid="uid://bfgxick64ch0d"]
+
+[ext_resource type="Script" uid="uid://dig1q6rf6jpr3" path="res://Scripts/A1/Menu.cs" id="1_263i0"]
+
+[node name="Menu" type="Control" unique_id=1057211982]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_263i0")
+
+[node name="HighScoreLabel" type="Label" parent="." unique_id=1059765867]
+layout_mode = 0
+offset_left = 459.0
+offset_top = 150.0
+offset_right = 499.0
+offset_bottom = 173.0
+tooltip_text = "High Score"
+mouse_filter = 1
+
+[node name="PlayButton" type="Button" parent="." unique_id=885518218]
+layout_mode = 0
+offset_left = 500.0
+offset_top = 300.0
+offset_right = 537.095
+offset_bottom = 331.0
+tooltip_text = "Play"
+mouse_filter = 1
+text = "Play"
+
+[node name="OptionsButton" type="Button" parent="." unique_id=1781620151]
+layout_mode = 0
+offset_left = 500.0
+offset_top = 360.0
+offset_right = 537.095
+offset_bottom = 391.0
+tooltip_text = "Options"
+mouse_filter = 1
+text = "Options"
+
+[node name="ExitButton" type="Button" parent="." unique_id=1020009669]
+layout_mode = 0
+offset_left = 500.0
+offset_top = 420.0
+offset_right = 537.095
+offset_bottom = 451.0
+mouse_filter = 1
+text = "Exit"

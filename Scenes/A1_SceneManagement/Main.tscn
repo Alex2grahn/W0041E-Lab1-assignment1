@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://cnnh0r3s8535s"]
+
+[ext_resource type="Script" uid="uid://dxmxva1gnfrpw" path="res://Scripts/A1/LevelManager.cs" id="1_75k0l"]
+
+[node name="Main" type="Node" unique_id=767440807]
+
+[node name="LevelManager" type="Node" parent="." unique_id=456114665]
+script = ExtResource("1_75k0l")
+LevelRootPath = NodePath("../LevelRoot")
+
+[node name="LevelRoot" type="Node" parent="." unique_id=1018161162]

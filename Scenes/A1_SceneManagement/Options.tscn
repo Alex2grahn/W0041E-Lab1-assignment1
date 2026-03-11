@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://401i27gjgeuc"]
+
+[ext_resource type="Script" uid="uid://0hy64s3r8tg1" path="res://Scripts/A1/Options.cs" id="1_lpwlt"]
+
+[node name="Options" type="Control" unique_id=819493514]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 1.0
+offset_top = 1.0
+offset_right = 1.0
+offset_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_lpwlt")
+
+[node name="Center" type="CenterContainer" parent="." unique_id=1234145480]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 3.0
+offset_right = 3.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBox" type="VBoxContainer" parent="Center" unique_id=1284297546]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="ClearButton" type="Button" parent="Center/VBox" unique_id=257493787]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(320, 60)
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_font_sizes/font_size = 28
+text = "Clear"
+
+[node name="BackButton" type="Button" parent="Center/VBox" unique_id=1788117397]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(320, 60)
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_font_sizes/font_size = 28
+text = "Back"

@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://dsc47iu8gj0j3"]
+
+[ext_resource type="Script" uid="uid://dsqyqcfhwonv6" path="res://Scripts/A1/GamePlayTimer.cs" id="1_iixsu"]
+
+[node name="GameTimer" type="Control" unique_id=1020607380]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_iixsu")
+
+[node name="TimerLabel" type="Label" parent="." unique_id=2133156289]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
